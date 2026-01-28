@@ -23,4 +23,7 @@ The chatbot uses the NLTK library to understand user input and respond to basic 
 
 ##  How to Run the Project
 1. Install Python
-2. Install NLTK using:
+2. Install NLTK using
+
+   #OUTPUT
+   <img width="1920" height="1008" alt="Image" src="https://github.com/user-attachments/assets/f415abf2-5fdd-4fa4-a80d-9fa4798a5026" />
